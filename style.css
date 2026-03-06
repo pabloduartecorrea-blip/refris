@@ -1,0 +1,67 @@
+@font-face{
+    font-family:'deepshadow';
+    src: url(fontes/Deep\ Shadow\ Under.ttf);src: url(fontes/Deep\ Shadow\ Over.ttf); src: url(fontes/Deep\ Shadow.ttf); format:('TrueType');
+    font-weight: bold;
+}
+
+*{
+    margin: 0;
+    padding: 0;}
+
+
+/*---------PAGINA-PRINCIPAL----------*/
+#banner{
+    background-size: cover;
+    /*float: right;*/
+    margin:0px;
+    width: 100%;
+    background-image: url(imagens/latas-principal.png);
+    height: 300px;
+    display: flex;
+    background-repeat: no-repeat;
+    justify-content: center;
+}
+/*aqui a baixo esta um erro, essas
+marcações sao para denominações do 
+HTML*/
+#banner img {
+    display: block;
+    width: 100%;
+    
+}
+#banner h1{
+    padding-top: 100px;
+    width: 500px;
+    text-align: center;
+    margin:0;
+    font-family:'deepshadow';
+    color: rgb(5, 5, 5) ;
+    -webkit-text-stroke: 2px white;
+    
+    
+}
+
+.botao{
+    display: inline-block;
+    padding: 10px 25px;
+    text-decoration: none;
+    border: solid 3px #2e210f;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #2e210f;
+    transition: 0.3s;
+    
+}
+
+
+
+/*---------COCA-COLA----------*/
+/*---------CC-SOBRE----------*/
+
+#sobre img{
+    float: left;
+    width: 200px;
+    height: 200px;
+}
+
+
